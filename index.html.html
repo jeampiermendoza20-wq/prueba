@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Mamá ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{
+  background:linear-gradient(135deg,#ff758c,#ff9a9e,#fad0c4);
+  min-height:100vh;
+  color:white;
+  overflow-x:hidden;
+}
+.hero{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:30px;
+}
+.title{
+  font-size:3rem;
+  margin-bottom:20px;
+}
+.subtitle{
+  font-size:1.2rem;
+  max-width:700px;
+  margin-bottom:30px;
+}
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+  width:100%;
+  max-width:900px;
+  margin:30px 0;
+}
+.photo-card{
+  background:rgba(255,255,255,.18);
+  backdrop-filter:blur(10px);
+  padding:15px;
+  border-radius:20px;
+  box-shadow:0 10px 30px rgba(0,0,0,.2);
+  transition:.4s;
+}
+.photo-card:hover{
+  transform:translateY(-10px) scale(1.03);
+}
+.photo-card img{
+  width:100%;
+  height:250px;
+  object-fit:cover;
+  border-radius:15px;
+}
+.photo-card p{
+  margin-top:10px;
+}
+.memory-box{
+  background:rgba(255,255,255,.15);
+  backdrop-filter:blur(12px);
+  padding:30px;
+  border-radius:25px;
+  max-width:750px;
+  margin-top:20px;
+  box-shadow:0 15px 35px rgba(0,0,0,.25);
+}
+.btn{
+  margin-top:20px;
+  padding:14px 30px;
+  border:none;
+  border-radius:30px;
+  background:white;
+  color:#ff4f81;
+  font-weight:bold;
+  cursor:pointer;
+  transition:.3s;
+}
+.btn:hover{
+  transform:scale(1.07);
+}
+.secret{
+  display:none;
+  margin-top:20px;
+  padding:20px;
+  border-radius:20px;
+  background:rgba(255,255,255,.2);
+}
+.floating{
+  position:fixed;
+  font-size:25px;
+  animation:float 8s linear infinite;
+  opacity:.8;
+}
+@keyframes float{
+  from{transform:translateY(100vh) rotate(0deg);opacity:0;}
+  to{transform:translateY(-20vh) rotate(360deg);opacity:1;}
+}
+.audio-player{
+  margin-top:25px;
+}
+</style>
+</head>
+<body>
+
+<div class="floating" style="left:10%;animation-delay:0s;">❤️</div>
+<div class="floating" style="left:30%;animation-delay:2s;">🌹</div>
+<div class="floating" style="left:60%;animation-delay:4s;">💖</div>
+<div class="floating" style="left:85%;animation-delay:6s;">✨</div>
+
+<section class="hero">
+  <h1 class="title">Feliz Día de la Madre ❤️</h1>
+  <p class="subtitle">Hoy quiero regalarte algo más que palabras: pequeños recuerdos, momentos y todo mi cariño en un solo lugar.</p>
+
+  <div class="gallery">
+    <div class="photo-card">
+      <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300" alt="Recuerdo 1">
+      <p>Un recuerdo bonito contigo 📸</p>
+    </div>
+    <div class="photo-card">
+      <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2" alt="Recuerdo 2">
+      <p>Momentos que siempre guardaré ❤️</p>
+    </div>
+    <div class="photo-card">
+      <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74" alt="Recuerdo 3">
+      <p>Gracias por todo mamá 🌷</p>
+    </div>
+  </div>
+
+  <div class="memory-box">
+    <h2>Mi carta para ti 💌</h2>
+    <p>
+      Tener una madre como tú es el mejor regalo que la vida me haya dado.
+      Te lo había dicho y hoy quiero repetírtelo con todo mi corazón.
+    </p>
+    <p>
+      Me siento orgulloso de la madre que me tocó,
+      y te juro que nunca te cambiaría por nada ni por nadie.
+    </p>
+
+    <button class="btn" onclick="showSecret()">Descubrir mensaje secreto ✨</button>
+
+    <div class="secret" id="secretMessage">
+      <h3>Secreto desbloqueado 🔓</h3>
+      <p>
+        Si pudiera elegir una vez más quién fuera mi mamá, te elegiría a ti mil veces. ❤️
+      </p>
+    </div>
+
+    <div class="audio-player">
+      <audio controls>
+        <source src="tu-cancion.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+  </div>
+</section>
+
+<script>
+function showSecret(){
+  const secret = document.getElementById('secretMessage');
+  secret.style.display = secret.style.display === 'block' ? 'none' : 'block';
+}
+</script>
+
+</body>
+</html>
